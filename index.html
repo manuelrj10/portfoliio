@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    <title>Personal Portfolio Website</title>
+</head>
+<body>
+    <!-- Header Design -->
+    <header class="header">
+        <a href="#" class="logo">M R</a>
+        <i class="fa-solid fa-bars" id="menu-icon"></i> <!-- Fixed ID -->
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#projectdone">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section Design -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hi, Myself</h3>
+            <h1><span>Manuel Rajesh</span></h1>
+            <p>"I’m an MCA student at Muthoot Institute of Technology and Science with a deep passion for technology. Always eager to learn, I explore new tools and technologies to stay ahead in the software development field. Welcome to my portfolio, where I showcase my journey and projects."</p>
+            <div class="social-media">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <a href="data:application/pdf;base64,YOUR_PDF_BASE64_STRING" download="manuellatestresume.pdf" class="btn">Download CV</a>
+        </div>
+        <div class="home-img">
+            <img src="circular_image.png" alt="Profile Image">
+        </div>
+    </section>
+<!--about section design-->
+<section class="about" id="about">
+    <div class="about-pic">
+        <img src="circular_image.png" alt="">
+    </div>
+    <div class="about-content">
+    <h2 class="about-heading">About <span>Me</span></h2>
+    <p>MCA Student at Muthoot Institute of Technology and Science with a strong foundation in computer science. Passionate about software development. Proficient in Php,Python. Eager to contribute to innovative projects and gain practical experience in the tech industry. This portfolio showcases my academic projects, demonstrating my skills in problem-solving, teamwork. I am a quick learner and a dedicated team player, always seeking new challenges and opportunities to grow.</p>
+    <a href="#" class="btn">Read more</a>
+    </div>
+    
+</section>
+<!--projectsdone-->
+<section class="projectdone" id="projectdone">
+    <h2 class="about-heading">My <span>Projects</span></h2>
+    <div class="project-container">
+        <div class="project-box">
+            <i class="fa-solid fa-gift"></i>
+           
+            <h3>Gift Hub</h3>
+            <p>Gift Hub is a web application designed for effortless gift delivery.
+                It empowers customers with a convenient platform to select and send gifts.
+                Businesses gain efficient management tools, while managers and delivery personnel streamline the delivery process.
+                This platform connects all stakeholders.</p>
+            <a href="#" class="btn">Read more</a>
+            
+        </div>
+        <div class="project-box">
+            <i class="fa-solid fa-gear"></i>
+            <h3>AI-Service Hub</h3>
+            <p>This AI-powered service hub streamlines service requests by connecting users and service providers (pickup boys).
+                It features a user-friendly interface for users to submit service requests and track their progress.An intelligent chatbot assists users in resolving minor issues and provides initial support.
+            
+            </p>
+            <a href="#" class="btn">Read more</a>
+            
+        </div>
+        <div class="project-box">
+            <i class="fa-solid fa-book"></i>
+            <h3>MITS-PMS</h3>
+            <p>This system simplifies campus placements by connecting students with potential employers. It facilitates job applications, interview scheduling, and placement tracking within a centralized platform. Administrators can effectively manage placements, generate reports, and enhance career services for students. </p>
+            <a href="#" class="btn">Read more</a>
+           
+        </div>
+    </div>
+</section>
+<!--contact me section design-->
+<section class="contact" id="contact">
+    <h2 class="about-heading">Contact <span>Me</span></h2>
+    <form action="#">
+        <div class="input-box">
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email Address">
+        </div>
+        <div class="input-box">
+            <input type="number" placeholder="Mobile Number">
+            <input type="text" placeholder="Email Subject">
+        </div>
+        <textarea name="" cols="30" rows="10" placeholder="Your Message"></textarea>
+        <input type="submit" value="Send Message " class="btn">
+    </form>
+</section>
+
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
